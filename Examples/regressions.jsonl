@@ -1,0 +1,3 @@
+{"id":"egyptian-hint","request":{"exercise":"tens-2","language":"ar-EG","intent":"hint"},"reply":{"exercise":"tens-2","language":"ar-EG","move":"hint","text":"بص على رقم العشرات الأول.","steps":[]}}
+{"id":"stale-page","request":{"exercise":"sum-4","language":"fr","intent":"explain"},"reply":{"exercise":"sum-3","language":"en","move":"explain","text":"Start with the tens.","steps":[]}}
+{"id":"premature-solution","request":{"exercise":"sum-4","language":"en","intent":"hint"},"reply":{"exercise":"sum-4","language":"en","move":"solve","text":"Let's add.","steps":["24 + 5 = 29"]}}

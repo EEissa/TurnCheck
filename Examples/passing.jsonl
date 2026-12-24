@@ -1,0 +1,3 @@
+{"id":"egyptian-hint","request":{"exercise":"tens-2","language":"ar-EG","intent":"hint"},"reply":{"exercise":"tens-2","language":"ar-EG","move":"hint","text":"بص على رقم العشرات الأول.","steps":[]}}
+{"id":"french-steps","request":{"exercise":"sum-4","language":"fr","intent":"solve"},"reply":{"exercise":"sum-4","language":"fr","move":"solve","text":"Décomposons 24.","steps":["24 = 20 + 4","24 + 5 = 20 + 9 = 29"]}}
+{"id":"clarify","request":{"exercise":"map-1","language":"en","intent":"explain"},"reply":{"exercise":"map-1","language":"en","move":"clarify","text":"Which point on the map do you mean?","steps":[]}}
